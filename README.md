@@ -40,3 +40,23 @@ The root `vercel.json` deploys both Python services and routes these endpoints:
 - `POST /api/rag/ask` with `{"question":"..."}`; health check: `GET /api/rag/health`.
 
 Set `GEMINI_API_KEY` or `GOOGLE_API_KEY` in Vercel to enable Gemini; otherwise the services use their offline behavior. The maintenance SQLite database and RAG query log use temporary function storage, so they are not durable across serverless instances.
+
+Task 1
+
+powershell
+cd C:\Users\shaik\OneDrive\Desktop\opsflo-assessment-new\task1_maintenance_agent
+.venv\Scripts\activate
+python -m maintenance_agent -v --db demo.db "Motor M-12 breaker keeps tripping and there is a burning smell"
+python -m maintenance_agent --db demo.db "Pump P-7 is vibrating a little"
+python -m maintenance_agent --db demo.db "Pump P-7 is vibrating again"
+python -m maintenance_agent -v --db demo.db "Pump P-7 vibration is back"
+python -m maintenance_agent --db demo.db "Something is wrong in bay 4"
+python -m maintenance_agent --db demo.db --list
+
+Task 4
+cd ..\task4_rag_assistant
+.venv\Scripts\activate
+python -m rag ingest
+python -m rag ask "What should I check if the motor breaker keeps tripping?"
+python -m rag ask "What is the warranty period for the pump?"
+Get-Content logs\queries.jsonl -Tail 1
