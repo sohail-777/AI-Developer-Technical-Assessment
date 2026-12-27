@@ -1,0 +1,334 @@
+[
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "Why does my pump sound like gravel is passing through it?",
+    "answerable": true,
+    "answer": "Cavitation sounds like gravel passing through the pump and is accompanied by vibration and pitting on the impeller. It happens when suction pressure falls low enough for the liquid to vaporise. Check for a clogged suction strainer, a partly closed suction valve, a low level in the supply tank, or liquid that is hotter than the design temperature. Never throttle the suction valve to control flow.",
+    "citations": [
+      "pump_troubleshooting#0"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "pump_troubleshooting#0",
+        "score": 0.3062,
+        "used": true,
+        "section": "Cavitation",
+        "text": "Cavitation sounds like gravel passing through the pump and is accompanied by vibration and pitting on the impeller. It happens when suction pressure falls low enough for the liquid to vaporise. Check for a clogged suction strainer, a partly closed suction valve, a low level in the supply tank, or liquid that is hotter than the design temperature. Never throttle the suction valve to control flow."
+      },
+      {
+        "id": "pump_troubleshooting#1",
+        "score": 0.1826,
+        "used": true,
+        "section": "Excessive vibration",
+        "text": "The usual causes of pump vibration are misalignment between pump and motor, a worn or damaged bearing, an unbalanced or blocked impeller, and loose foundation bolts. Check shaft alignment with a dial indicator or laser tool and tighten foundation bolts before replacing parts."
+      },
+      {
+        "id": "pump_troubleshooting#2",
+        "score": 0.1667,
+        "used": true,
+        "section": "Mechanical seal leakage",
+        "text": "A few drops during the first hours of a new seal can be normal. Continuous leakage means the seal faces are worn or damaged, often after dry running. Stop the pump if the leaking liquid is hazardous or hot. Replace the seal as a complete set and confirm the pump is primed before restarting."
+      },
+      {
+        "id": "sensor_calibration#3",
+        "score": 0.0,
+        "used": false,
+        "section": "Calibration interval",
+        "text": "Calibrate pressure and temperature transmitters every 12 months, and after any repair or suspected overload. Record the as-found and as-left values for each calibration."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "What should I check if the motor breaker keeps tripping?",
+    "answerable": true,
+    "answer": "If the overload relay or circuit breaker trips, do not reset it repeatedly. Isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting. A reading below 1 megaohm indicates that the winding is damp or damaged and the motor must not be energised.",
+    "citations": [
+      "motor_maintenance#1"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "motor_maintenance#1",
+        "score": 0.3354,
+        "used": true,
+        "section": "Breaker or overload tripping",
+        "text": "If the overload relay or circuit breaker trips, do not reset it repeatedly. Isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting. A reading below 1 megaohm indicates that the winding is damp or damaged and the motor must not be energised."
+      },
+      {
+        "id": "motor_maintenance#0",
+        "score": 0.1917,
+        "used": true,
+        "section": "Overheating",
+        "text": "A motor that runs hot is usually overloaded, poorly ventilated, or supplied with unbalanced voltage. First check that the cooling fan and air vents are clean and unobstructed. Then measure the running current on all three phases and compare it with the full load current on the nameplate. A voltage unbalance above 2 percent between phases causes a much larger temperature rise and must be corrected at the supply."
+      },
+      {
+        "id": "pump_troubleshooting#1",
+        "score": 0.1333,
+        "used": true,
+        "section": "Excessive vibration",
+        "text": "The usual causes of pump vibration are misalignment between pump and motor, a worn or damaged bearing, an unbalanced or blocked impeller, and loose foundation bolts. Check shaft alignment with a dial indicator or laser tool and tighten foundation bolts before replacing parts."
+      },
+      {
+        "id": "motor_maintenance#2",
+        "score": 0.1174,
+        "used": false,
+        "section": "Bearing lubrication",
+        "text": "Grease motor bearings at the interval stated on the lubrication plate, typically every 2,000 to 4,000 running hours. Use the specified grease type and do not mix greases. Over-greasing is as harmful as under-greasing because excess grease churns and overheats the bearing."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "How often should conveyor gearbox oil be changed?",
+    "answerable": true,
+    "answer": "Inspect the belt surface and splices every week for cuts, fraying and lifting. Check the gearbox oil level monthly and change the gearbox oil every 8,000 running hours or once a year, whichever comes first. Test the emergency stop pull cord at the start of every shift.",
+    "citations": [
+      "conveyor_maintenance#2"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "conveyor_maintenance#2",
+        "score": 0.3904,
+        "used": true,
+        "section": "Inspection schedule",
+        "text": "Inspect the belt surface and splices every week for cuts, fraying and lifting. Check the gearbox oil level monthly and change the gearbox oil every 8,000 running hours or once a year, whichever comes first. Test the emergency stop pull cord at the start of every shift."
+      },
+      {
+        "id": "sensor_calibration#2",
+        "score": 0.0857,
+        "used": false,
+        "section": "Proximity switches",
+        "text": "If a proximity switch stops detecting parts, clean the sensing face, check the gap against the rated sensing distance, and confirm the indicator LED changes state when a metal target approaches."
+      },
+      {
+        "id": "conveyor_maintenance#1",
+        "score": 0.0714,
+        "used": false,
+        "section": "Belt slipping",
+        "text": "Slipping on the drive pulley is caused by low belt tension, overload, or a worn or wet pulley lagging. Increase tension gradually using the take-up unit. Do not apply belt dressing to stop slipping."
+      },
+      {
+        "id": "conveyor_maintenance#0",
+        "score": 0.0707,
+        "used": false,
+        "section": "Belt mistracking",
+        "text": "A belt that drifts to one side is usually caused by material build-up on pulleys or rollers, a frame that is not level or square, or off-centre loading. Clean the pulleys and rollers first. Then adjust the tail pulley in small steps, allowing the belt several full revolutions after each adjustment."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "What does a 0 mA reading on a 4-20 mA loop mean?",
+    "answerable": true,
+    "answer": "In a 4-20 mA loop, 4 mA represents the bottom of the measuring range and 20 mA the top. A reading of 0 mA means the loop is broken or unpowered. A reading below 3.8 mA or above 20.5 mA usually signals a transmitter fault. Check supply voltage at the transmitter before replacing it.",
+    "citations": [
+      "sensor_calibration#1"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "sensor_calibration#1",
+        "score": 0.7581,
+        "used": true,
+        "section": "4-20 mA loop checks",
+        "text": "In a 4-20 mA loop, 4 mA represents the bottom of the measuring range and 20 mA the top. A reading of 0 mA means the loop is broken or unpowered. A reading below 3.8 mA or above 20.5 mA usually signals a transmitter fault. Check supply voltage at the transmitter before replacing it."
+      },
+      {
+        "id": "sensor_calibration#0",
+        "score": 0.087,
+        "used": false,
+        "section": "Erratic temperature readings",
+        "text": "Erratic thermocouple or RTD readings are most often caused by loose terminals, moisture in the sensor head, damaged cable insulation, or electrical noise from power cables run alongside signal cables. Check the terminals and use shielded cable earthed at one end only."
+      },
+      {
+        "id": "motor_maintenance#1",
+        "score": 0.0754,
+        "used": false,
+        "section": "Breaker or overload tripping",
+        "text": "If the overload relay or circuit breaker trips, do not reset it repeatedly. Isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting. A reading below 1 megaohm indicates that the winding is damp or damaged and the motor must not be energised."
+      },
+      {
+        "id": "motor_maintenance#2",
+        "score": 0.0396,
+        "used": false,
+        "section": "Bearing lubrication",
+        "text": "Grease motor bearings at the interval stated on the lubrication plate, typically every 2,000 to 4,000 running hours. Use the specified grease type and do not mix greases. Over-greasing is as harmful as under-greasing because excess grease churns and overheats the bearing."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "How do I verify zero energy before working on a machine?",
+    "answerable": true,
+    "answer": "Release or block stored energy: discharge capacitors, bleed air and hydraulic pressure, and support raised parts. Then verify zero energy by trying to start the machine and by testing for voltage with a tester that has been proved on a known live source.",
+    "citations": [
+      "lockout_tagout#1"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "lockout_tagout#1",
+        "score": 0.4243,
+        "used": true,
+        "section": "Stored energy and verification",
+        "text": "Release or block stored energy: discharge capacitors, bleed air and hydraulic pressure, and support raised parts. Then verify zero energy by trying to start the machine and by testing for voltage with a tester that has been proved on a known live source."
+      },
+      {
+        "id": "lockout_tagout#0",
+        "score": 0.3727,
+        "used": true,
+        "section": "Before starting work",
+        "text": "Notify affected operators. Shut the machine down using the normal stop control. Isolate every energy source, including electrical, pneumatic, hydraulic and gravity. Each person working on the machine applies their own lock and tag to each isolation point."
+      },
+      {
+        "id": "motor_maintenance#2",
+        "score": 0.0,
+        "used": false,
+        "section": "Bearing lubrication",
+        "text": "Grease motor bearings at the interval stated on the lubrication plate, typically every 2,000 to 4,000 running hours. Use the specified grease type and do not mix greases. Over-greasing is as harmful as under-greasing because excess grease churns and overheats the bearing."
+      },
+      {
+        "id": "pump_troubleshooting#1",
+        "score": 0.0,
+        "used": false,
+        "section": "Excessive vibration",
+        "text": "The usual causes of pump vibration are misalignment between pump and motor, a worn or damaged bearing, an unbalanced or blocked impeller, and loose foundation bolts. Check shaft alignment with a dial indicator or laser tool and tighten foundation bolts before replacing parts."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "The conveyor belt is drifting to one side. What do I do?",
+    "answerable": true,
+    "answer": "A belt that drifts to one side is usually caused by material build-up on pulleys or rollers, a frame that is not level or square, or off-centre loading. Clean the pulleys and rollers first. Then adjust the tail pulley in small steps, allowing the belt several full revolutions after each adjustment.",
+    "citations": [
+      "conveyor_maintenance#0"
+    ],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "conveyor_maintenance#0",
+        "score": 0.4899,
+        "used": true,
+        "section": "Belt mistracking",
+        "text": "A belt that drifts to one side is usually caused by material build-up on pulleys or rollers, a frame that is not level or square, or off-centre loading. Clean the pulleys and rollers first. Then adjust the tail pulley in small steps, allowing the belt several full revolutions after each adjustment."
+      },
+      {
+        "id": "conveyor_maintenance#1",
+        "score": 0.4124,
+        "used": true,
+        "section": "Belt slipping",
+        "text": "Slipping on the drive pulley is caused by low belt tension, overload, or a worn or wet pulley lagging. Increase tension gradually using the take-up unit. Do not apply belt dressing to stop slipping."
+      },
+      {
+        "id": "conveyor_maintenance#2",
+        "score": 0.2705,
+        "used": true,
+        "section": "Inspection schedule",
+        "text": "Inspect the belt surface and splices every week for cuts, fraying and lifting. Check the gearbox oil level monthly and change the gearbox oil every 8,000 running hours or once a year, whichever comes first. Test the emergency stop pull cord at the start of every shift."
+      },
+      {
+        "id": "sensor_calibration#3",
+        "score": 0.0,
+        "used": false,
+        "section": "Calibration interval",
+        "text": "Calibrate pressure and temperature transmitters every 12 months, and after any repair or suspected overload. Record the as-found and as-left values for each calibration."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "What is the warranty period for the pump?",
+    "answerable": false,
+    "answer": "I don't know: the knowledge base does not cover this question.",
+    "citations": [],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "pump_troubleshooting#1",
+        "score": 0.2582,
+        "used": true,
+        "section": "Excessive vibration",
+        "text": "The usual causes of pump vibration are misalignment between pump and motor, a worn or damaged bearing, an unbalanced or blocked impeller, and loose foundation bolts. Check shaft alignment with a dial indicator or laser tool and tighten foundation bolts before replacing parts."
+      },
+      {
+        "id": "pump_troubleshooting#2",
+        "score": 0.2357,
+        "used": true,
+        "section": "Mechanical seal leakage",
+        "text": "A few drops during the first hours of a new seal can be normal. Continuous leakage means the seal faces are worn or damaged, often after dry running. Stop the pump if the leaking liquid is hazardous or hot. Replace the seal as a complete set and confirm the pump is primed before restarting."
+      },
+      {
+        "id": "pump_troubleshooting#0",
+        "score": 0.1443,
+        "used": true,
+        "section": "Cavitation",
+        "text": "Cavitation sounds like gravel passing through the pump and is accompanied by vibration and pitting on the impeller. It happens when suction pressure falls low enough for the liquid to vaporise. Check for a clogged suction strainer, a partly closed suction valve, a low level in the supply tank, or liquid that is hotter than the design temperature. Never throttle the suction valve to control flow."
+      },
+      {
+        "id": "sensor_calibration#3",
+        "score": 0.0,
+        "used": false,
+        "section": "Calibration interval",
+        "text": "Calibrate pressure and temperature transmitters every 12 months, and after any repair or suspected overload. Record the as-found and as-left values for each calibration."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T04:48:12+00:00",
+    "question": "How do I bake a chocolate cake?",
+    "answerable": false,
+    "answer": "I don't know: the knowledge base does not cover this question.",
+    "citations": [],
+    "embedder": "hashing-2048",
+    "generator": "extractive",
+    "error": null,
+    "retrieved": [
+      {
+        "id": "lockout_tagout#1",
+        "score": 0.0,
+        "used": false,
+        "section": "Stored energy and verification",
+        "text": "Release or block stored energy: discharge capacitors, bleed air and hydraulic pressure, and support raised parts. Then verify zero energy by trying to start the machine and by testing for voltage with a tester that has been proved on a known live source."
+      },
+      {
+        "id": "motor_maintenance#1",
+        "score": 0.0,
+        "used": false,
+        "section": "Breaker or overload tripping",
+        "text": "If the overload relay or circuit breaker trips, do not reset it repeatedly. Isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting. A reading below 1 megaohm indicates that the winding is damp or damaged and the motor must not be energised."
+      },
+      {
+        "id": "pump_troubleshooting#1",
+        "score": 0.0,
+        "used": false,
+        "section": "Excessive vibration",
+        "text": "The usual causes of pump vibration are misalignment between pump and motor, a worn or damaged bearing, an unbalanced or blocked impeller, and loose foundation bolts. Check shaft alignment with a dial indicator or laser tool and tighten foundation bolts before replacing parts."
+      },
+      {
+        "id": "sensor_calibration#3",
+        "score": 0.0,
+        "used": false,
+        "section": "Calibration interval",
+        "text": "Calibrate pressure and temperature transmitters every 12 months, and after any repair or suspected overload. Record the as-found and as-left values for each calibration."
+      }
+    ]
+  }
+]

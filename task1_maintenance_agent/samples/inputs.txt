@@ -1,0 +1,8 @@
+Motor M-12 breaker keeps tripping and there is a burning smell from the control panel.
+Pump P-101 has a loud grinding noise and the bearing housing is vibrating.
+Temperature sensor on boiler 2 is showing erratic readings.
+Slight oil leak near the gearbox of conveyor CNV-3, not urgent.
+Something is wrong with the machine in bay 4.
+Pump P-101 is vibrating again after yesterday's repair.
+Pump P-101 vibration has returned for the third time this week.
+No smoke or sparks, but the proximity switch on press 7 is not detecting parts and production is stopped.
