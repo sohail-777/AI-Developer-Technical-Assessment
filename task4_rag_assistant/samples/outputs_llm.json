@@ -1,9 +1,9 @@
 [
   {
-    "timestamp": "2026-12-27T07:51:52+00:00",
+    "timestamp": "2026-12-27T13:05:31+00:00",
     "question": "Why does my pump sound like gravel is passing through it?",
     "answerable": true,
-    "answer": "It happens when suction pressure falls low enough for the liquid to vaporise, which can be caused by a clogged suction strainer, a partly closed suction valve, a low level in the supply tank, or liquid that is hotter than the design temperature.",
+    "answer": "The pump sounds like gravel is passing through it due to cavitation, which happens when suction pressure falls low enough for the liquid to vaporise.",
     "citations": [
       "pump_troubleshooting#0"
     ],
@@ -42,10 +42,10 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:51:54+00:00",
+    "timestamp": "2026-12-27T13:05:32+00:00",
     "question": "What should I check if the motor breaker keeps tripping?",
     "answerable": true,
-    "answer": "If the overload relay or circuit breaker trips, isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting (a reading below 1 megaohm indicates a damp or damaged winding and the motor must not be energised). Do not reset it repeatedly.",
+    "answer": "If the overload relay or circuit breaker trips, do not reset it repeatedly. Isolate the motor and find the cause. Common causes are a seized bearing or jammed load, loose terminal connections, a failed winding, and an incorrect overload setting. Measure insulation resistance with an insulation tester before restarting; a reading below 1 megaohm indicates a damp or damaged winding, and the motor must not be energised.",
     "citations": [
       "motor_maintenance#1"
     ],
@@ -84,16 +84,14 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:51:58+00:00",
+    "timestamp": "2026-12-27T13:05:33+00:00",
     "question": "How often should conveyor gearbox oil be changed?",
-    "answerable": true,
-    "answer": "Change the gearbox oil every 8,000 running hours or once a year, whichever comes first.",
-    "citations": [
-      "conveyor_maintenance#2"
-    ],
+    "answerable": false,
+    "answer": "The answer could not be generated. See the retrieved chunks and the error.",
+    "citations": [],
     "embedder": "gemini-embedding-2-768",
     "generator": "llm",
-    "error": null,
+    "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "retrieved": [
       {
         "id": "conveyor_maintenance#2",
@@ -126,16 +124,14 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:52:01+00:00",
+    "timestamp": "2026-12-27T13:05:39+00:00",
     "question": "What does a 0 mA reading on a 4-20 mA loop mean?",
-    "answerable": true,
-    "answer": "A reading of 0 mA means the loop is broken or unpowered.",
-    "citations": [
-      "sensor_calibration#1"
-    ],
+    "answerable": false,
+    "answer": "The answer could not be generated. See the retrieved chunks and the error.",
+    "citations": [],
     "embedder": "gemini-embedding-2-768",
     "generator": "llm",
-    "error": null,
+    "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "retrieved": [
       {
         "id": "sensor_calibration#1",
@@ -168,16 +164,14 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:52:03+00:00",
+    "timestamp": "2026-12-27T13:05:40+00:00",
     "question": "How do I verify zero energy before working on a machine?",
-    "answerable": true,
-    "answer": "Verify zero energy by trying to start the machine and by testing for voltage with a tester that has been proved on a known live source.",
-    "citations": [
-      "lockout_tagout#1"
-    ],
+    "answerable": false,
+    "answer": "The answer could not be generated. See the retrieved chunks and the error.",
+    "citations": [],
     "embedder": "gemini-embedding-2-768",
     "generator": "llm",
-    "error": null,
+    "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "retrieved": [
       {
         "id": "lockout_tagout#1",
@@ -210,7 +204,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:52:05+00:00",
+    "timestamp": "2026-12-27T13:05:42+00:00",
     "question": "The conveyor belt is drifting to one side. What do I do?",
     "answerable": true,
     "answer": "Clean the pulleys and rollers first. Then adjust the tail pulley in small steps, allowing the belt several full revolutions after each adjustment.",
@@ -252,7 +246,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:52:06+00:00",
+    "timestamp": "2026-12-27T13:05:43+00:00",
     "question": "What is the warranty period for the pump?",
     "answerable": false,
     "answer": "I don't know: the knowledge base does not cover this question.",
@@ -292,7 +286,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-27T07:52:08+00:00",
+    "timestamp": "2026-12-27T13:05:45+00:00",
     "question": "How do I bake a chocolate cake?",
     "answerable": false,
     "answer": "I don't know: the knowledge base does not cover this question.",
