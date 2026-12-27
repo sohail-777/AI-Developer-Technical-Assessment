@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "task1_maintenance_agent": {
+      "root": "task1_maintenance_agent",
+      "runtime": "python"
+    },
+    "task4_rag_assistant": {
+      "root": "task4_rag_assistant",
+      "runtime": "python"
+    }
+  },
+  "rewrites": []
+}
