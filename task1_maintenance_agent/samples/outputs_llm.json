@@ -3,25 +3,25 @@
     "category": "Electrical",
     "priority": "High",
     "equipment_id": "M-12",
-    "summary": "Motor M-12 breaker tripping and burning smell from control panel",
-    "reasoning": "Motor breaker tripping and burning smell from the control panel indicate a severe electrical fault or potential fire hazard.",
-    "confidence": 0.99,
+    "summary": "Motor M-12 breaker keeps tripping and there is a burning smell from the control panel.",
+    "reasoning": "Keyword scores: Electrical=7, Mechanical=0, Sensor=0",
+    "confidence": 0.9,
     "ticket_id": 1,
     "complaint": "Motor M-12 breaker keeps tripping and there is a burning smell from the control panel.",
-    "classified_by": "llm",
+    "classified_by": "rules",
     "applied_policies": [
       "safety_hazard: burning smell"
     ],
-    "needs_human_review": false,
-    "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:15+00:00"
+    "needs_human_review": true,
+    "fallback_reason": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "created_at": "2026-12-27T08:12:06+00:00"
   },
   {
     "category": "Mechanical",
     "priority": "High",
     "equipment_id": "P-101",
-    "summary": "Pump P-101 loud grinding noise and bearing vibration",
-    "reasoning": "Pump P-101 is experiencing a loud grinding noise and bearing housing vibration, which indicates a severe mechanical failure (likely bearing or shaft issues) causing significant potential damage or operational stoppage.",
+    "summary": "Pump P-101 loud grinding noise and vibration",
+    "reasoning": "Loud grinding noise and bearing housing vibration on Pump P-101 indicate a severe mechanical issue (such as bearing failure) that could lead to equipment failure or stoppage.",
     "confidence": 0.99,
     "ticket_id": 2,
     "complaint": "Pump P-101 has a loud grinding noise and the bearing housing is vibrating.",
@@ -29,14 +29,14 @@
     "applied_policies": [],
     "needs_human_review": false,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:18+00:00"
+    "created_at": "2026-12-27T08:12:09+00:00"
   },
   {
     "category": "Sensor",
     "priority": "Medium",
     "equipment_id": "BOILER-2",
-    "summary": "Temperature sensor on boiler 2 showing erratic readings",
-    "reasoning": "The temperature sensor on boiler 2 is producing erratic readings, which falls under the Sensor category. Priority is Medium as the equipment is still operating (degraded readings), but needs attention to ensure proper process control and safety. No specific valid equipment ID tag (like B-201) was provided in the query, so equipment_id is set to null.",
+    "summary": "Boiler 2 temperature sensor erratic readings",
+    "reasoning": "The complaint states that the temperature sensor on boiler 2 is showing erratic readings, which is a classic sensor fault. The equipment is still running (degraded readings), making the priority Medium.",
     "confidence": 0.95,
     "ticket_id": 3,
     "complaint": "Temperature sensor on boiler 2 is showing erratic readings.",
@@ -44,29 +44,29 @@
     "applied_policies": [],
     "needs_human_review": false,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:20+00:00"
+    "created_at": "2026-12-27T08:12:11+00:00"
   },
   {
     "category": "Mechanical",
     "priority": "Low",
     "equipment_id": "CNV-3",
-    "summary": "Slight oil leak near the gearbox of conveyor CNV-3",
-    "reasoning": "The complaint reports a slight oil leak near the gearbox of conveyor CNV-3. An oil leak involving a gearbox and mechanical components falls under the Mechanical category. The reporter explicitly stated it is 'not urgent', which aligns with a Low priority.",
-    "confidence": 1.0,
+    "summary": "Slight oil leak near gearbox on CNV-3",
+    "reasoning": "The complaint describes a slight oil leak near the gearbox of conveyor CNV-3 and explicitly states it is not urgent, classifying it as a low-priority mechanical issue.",
+    "confidence": 0.95,
     "ticket_id": 4,
     "complaint": "Slight oil leak near the gearbox of conveyor CNV-3, not urgent.",
     "classified_by": "llm",
     "applied_policies": [],
     "needs_human_review": false,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:25+00:00"
+    "created_at": "2026-12-27T08:12:15+00:00"
   },
   {
     "category": "Unknown",
-    "priority": "Low",
+    "priority": "Medium",
     "equipment_id": null,
     "summary": "Unspecified issue with machine in bay 4",
-    "reasoning": "The complaint mentions a machine in bay 4, but no specific equipment ID or details about the issue are provided to investigate further or classify accurately.",
+    "reasoning": "The complaint mentions bay 4 but does not identify a specific equipment tag or machine type, and has insufficient detail to categorize the issue further.",
     "confidence": 0.8,
     "ticket_id": 5,
     "complaint": "Something is wrong with the machine in bay 4.",
@@ -74,14 +74,14 @@
     "applied_policies": [],
     "needs_human_review": true,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:27+00:00"
+    "created_at": "2026-12-27T08:12:17+00:00"
   },
   {
     "category": "Mechanical",
     "priority": "High",
     "equipment_id": "P-101",
-    "summary": "Pump P-101 vibrating again after recent repair",
-    "reasoning": "Pump P-101 is experiencing ongoing severe vibration following a recent mechanical repair for bearing issues, indicating a persistent mechanical fault impacting equipment operation.",
+    "summary": "Pump P-101 vibrating again after yesterday's repair",
+    "reasoning": "Pump P-101 is experiencing ongoing severe vibration immediately following a recent mechanical repair for vibration and grinding noise, indicating the issue persists and impacts equipment reliability.",
     "confidence": 0.95,
     "ticket_id": 6,
     "complaint": "Pump P-101 is vibrating again after yesterday's repair.",
@@ -89,15 +89,15 @@
     "applied_policies": [],
     "needs_human_review": false,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:32+00:00"
+    "created_at": "2026-12-27T08:12:21+00:00"
   },
   {
     "category": "Mechanical",
     "priority": "High",
     "equipment_id": "P-101",
-    "summary": "Pump P-101 recurring vibration issue (third time this week)",
-    "reasoning": "Repeated vibration issues on pump P-101 (third time this week) indicate an ongoing mechanical fault such as bearing wear or misalignment, impacting reliable operation.",
-    "confidence": 0.95,
+    "summary": "Pump P-101 recurring vibration issue for the third time this week",
+    "reasoning": "Repeated heavy vibration issues on Pump P-101 (third time this week, previous tickets also for vibration and grinding) indicate a recurring mechanical failure such as misalignment, bearing wear, or unbalance causing production impact and potential equipment damage.",
+    "confidence": 0.99,
     "ticket_id": 7,
     "complaint": "Pump P-101 vibration has returned for the third time this week.",
     "classified_by": "llm",
@@ -106,21 +106,21 @@
     ],
     "needs_human_review": false,
     "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:37+00:00"
+    "created_at": "2026-12-27T08:12:24+00:00"
   },
   {
     "category": "Sensor",
     "priority": "High",
     "equipment_id": "PRESS-7",
-    "summary": "Proximity switch on press 7 not detecting parts and production stopped",
-    "reasoning": "The proximity switch is failing to detect parts, which falls under Sensor category. Production is stopped, making it High priority. 'press 7' is a description rather than a valid equipment tag (like P-101), so equipment_id is set to null.",
-    "confidence": 0.99,
+    "summary": "No smoke or sparks, but the proximity switch on press 7 is not detecting parts and production is stopped.",
+    "reasoning": "Keyword scores: Electrical=3, Mechanical=0, Sensor=4",
+    "confidence": 0.6,
     "ticket_id": 8,
     "complaint": "No smoke or sparks, but the proximity switch on press 7 is not detecting parts and production is stopped.",
-    "classified_by": "llm",
+    "classified_by": "rules",
     "applied_policies": [],
-    "needs_human_review": false,
-    "fallback_reason": null,
-    "created_at": "2026-12-27T07:46:40+00:00"
+    "needs_human_review": true,
+    "fallback_reason": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+    "created_at": "2026-12-27T08:12:26+00:00"
   }
 ]

@@ -31,3 +31,12 @@ python -m pytest                   # no API key or network needed
 Offline mode is a fallback so the project can be run and tested anywhere. It is **not** an LLM and is much weaker at understanding phrasing.
 
 Sample outputs are in each `samples/` folder. The file name shows which mode produced it (`outputs_offline.json` or `outputs_llm.json`).
+
+## Vercel APIs
+
+The root `vercel.json` deploys both Python services and routes these endpoints:
+
+- `POST /api/maintenance/triage` with `{"complaint":"..."}`; health check: `GET /api/maintenance/health`.
+- `POST /api/rag/ask` with `{"question":"..."}`; health check: `GET /api/rag/health`.
+
+Set `GEMINI_API_KEY` or `GOOGLE_API_KEY` in Vercel to enable Gemini; otherwise the services use their offline behavior. The maintenance SQLite database and RAG query log use temporary function storage, so they are not durable across serverless instances.

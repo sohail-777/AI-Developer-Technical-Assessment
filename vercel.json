@@ -3,12 +3,27 @@
   "services": {
     "task1_maintenance_agent": {
       "root": "task1_maintenance_agent",
-      "runtime": "python"
+      "runtime": "python",
+      "entrypoint": "api:app"
     },
     "task4_rag_assistant": {
       "root": "task4_rag_assistant",
-      "runtime": "python"
+      "runtime": "python",
+      "entrypoint": "api:app"
     }
   },
-  "rewrites": []
+  "rewrites": [
+    {
+      "source": "/api/maintenance/(.*)",
+      "destination": {
+        "service": "task1_maintenance_agent"
+      }
+    },
+    {
+      "source": "/api/rag/(.*)",
+      "destination": {
+        "service": "task4_rag_assistant"
+      }
+    }
+  ]
 }
